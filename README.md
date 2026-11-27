@@ -22,6 +22,15 @@ Planned: VIRoleManager, StoragePolicyManager, VDSPortGroupManager and nsx-segmen
 
 ---
 
+## Step-by-step guide
+
+The viewer belongs to the toolkits of a side-by-side migration to VCF 9. The guide on docs.hollebollevsan.nl shows where it helps:
+
+- [Carrying over the vCenter configuration, before you start](https://docs.hollebollevsan.nl/docs/30-carry-over-vcenter-configuration/#before-you-start): baseline exports of the source, and an HTML report of an export with `-Report` (VIFolderManager, VITagManager).
+- [Side-by-side migration: build new, then move the workloads](https://docs.hollebollevsan.nl/docs/29-side-by-side-migration/#toolkits): the whole route, and how this toolkit fits with the others.
+
+---
+
 ## Three ways to use it
 
 **1. Open the viewer and drop exports on it.** Double-click `viewer.html`, then drop one or more export files on the page (or use **Open export files**). Click a file for its overview. With two exports of the same toolkit, **Compare** shows what's missing on the target, what's different, what's only on the target and what's the same. The older export is the source; **Swap** turns it round. **Hide items that are the same** keeps the list short.
