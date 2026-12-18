@@ -59,3 +59,7 @@ The viewer belongs to the toolkits of a side-by-side migration to VCF 9. The gui
 ## Author
 
 Paul van Dieen – [hollebollevsan.nl](https://www.hollebollevsan.nl)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
